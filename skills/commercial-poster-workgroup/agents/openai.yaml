@@ -1,0 +1,4 @@
+interface:
+  display_name: "商用海报工作组"
+  short_description: "产品核验、创意构图、文字入画与投放复核"
+  default_prompt: "使用 $commercial-poster-workgroup 分析这个产品和目标市场，设计并生成可投放的海报组："

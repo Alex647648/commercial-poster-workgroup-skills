@@ -1,0 +1,23 @@
+{
+  "package": "commercial-poster-workgroup-skills",
+  "version": "1.0.0",
+  "skill_count": 7,
+  "source_repository": "https://github.com/Alex647648/gc-aesthetic-style-skills",
+  "source_commit": "1f9ad1168f70fc563d9acecd79b087bbf7ddf4bc",
+  "skills": [
+    {"name": "commercial-poster-workgroup", "path": "skills/commercial-poster-workgroup", "role": "orchestrator"},
+    {"name": "product-ad-strategy", "path": "skills/product-ad-strategy", "role": "product-and-evidence"},
+    {"name": "audience-conversion-copy", "path": "skills/audience-conversion-copy", "role": "audience-and-copy"},
+    {"name": "visual-metaphor-ads", "path": "skills/visual-metaphor-ads", "role": "concept-and-drama"},
+    {"name": "product-locked-visual-ads", "path": "skills/product-locked-visual-ads", "role": "identity-and-generation"},
+    {"name": "visual-reference-to-skill", "path": "skills/visual-reference-to-skill", "role": "reference-analysis"},
+    {"name": "gc-commercial-visual-translation", "path": "skills/gc-commercial-visual-translation", "role": "style-translation"}
+  ],
+  "case": {
+    "name": "Aurasunny Jungle UK/AU/NZ Facebook set",
+    "poster_count": 4,
+    "product_reference_count": 4,
+    "price_verification_date": "2026-12-10",
+    "entry": "skills/commercial-poster-workgroup/references/aurasunny-jungle-case.md"
+  }
+}
