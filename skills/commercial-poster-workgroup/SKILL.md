@@ -14,6 +14,7 @@ Use one coordinated process: **source evidence → audience tension → one-fram
 - For concept development, use [concept and layout](references/concept-and-layout.md). Develop distinct attention mechanisms and choose the strongest claim-connected ones. If a style reference is supplied, first separate transferable grammar from its particular brand, subject, color and screenshot UI.
 - For image creation, use [production and review](references/production-and-review.md). Supply authorized canonical product imagery as identity reference, generate the complete art and exact copy together, then inspect the resulting pixels.
 - For a concrete quality benchmark, read [Aurasunny Jungle case](references/aurasunny-jungle-case.md) and inspect the four approved posters in `assets/jungle-case/posters/`. Treat them as **communication and finish examples**, not as templates to copy or as proof of performance. The case's product reference images in `assets/jungle-case/product-references/` are only for that SKU.
+- For a stronger dramatic-layout benchmark, read [Aurasunny training collar V5](references/aurasunny-collar-v5-case.md) and inspect its four previews in `assets/training-collar-v5/posters/`. Borrow the relationship between action, large type and product; verify all device details and claims independently.
 
 ## Minimum production contract
 

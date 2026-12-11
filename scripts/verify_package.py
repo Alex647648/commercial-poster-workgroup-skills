@@ -23,4 +23,7 @@ case_dir = root / "skills/commercial-poster-workgroup/assets/jungle-case"
 assert len(list((case_dir / "posters").glob("*.png"))) == manifest["case"]["poster_count"]
 assert len(list((case_dir / "product-references").glob("*.jpg"))) == manifest["case"]["product_reference_count"]
 assert (root / manifest["case"]["entry"]).is_file()
-print("Package valid: 7 skills, 4 posters, 4 product references")
+visual_dir = root / "skills/commercial-poster-workgroup/assets/training-collar-v5/posters"
+assert len(list(visual_dir.glob("*.jpg"))) == manifest["visual_reference"]["poster_preview_count"]
+assert (root / manifest["visual_reference"]["entry"]).is_file()
+print("Package valid: 7 skills, 4 Jungle posters, 4 product references, 4 V5 visual previews")
