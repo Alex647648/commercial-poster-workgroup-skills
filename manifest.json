@@ -13,16 +13,9 @@
     {"name": "visual-reference-to-skill", "path": "skills/visual-reference-to-skill", "role": "reference-analysis"},
     {"name": "gc-commercial-visual-translation", "path": "skills/gc-commercial-visual-translation", "role": "style-translation"}
   ],
-  "case": {
-    "name": "Aurasunny Jungle UK/AU/NZ Facebook set",
-    "poster_count": 4,
-    "product_reference_count": 4,
-    "price_verification_date": "2026-12-10",
-    "entry": "skills/commercial-poster-workgroup/references/aurasunny-jungle-case.md"
-  },
-  "visual_reference": {
-    "name": "Aurasunny training collar V5",
-    "poster_preview_count": 4,
-    "entry": "skills/commercial-poster-workgroup/references/aurasunny-collar-v5-case.md"
+  "visual_previews": {
+    "count": 4,
+    "directory": "skills/commercial-poster-workgroup/assets/poster-previews",
+    "guide": "skills/commercial-poster-workgroup/references/poster-preview-grammar.md"
   }
 }

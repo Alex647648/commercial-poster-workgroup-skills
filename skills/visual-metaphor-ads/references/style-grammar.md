@@ -2,13 +2,13 @@
 
 The source set contains eight 1080 × 1920 full ads and one overview screenshot. It mixes brands and categories. The shared method is a **single absurd, legible event** given the finish of a real product campaign. These are observations of the supplied images, not claims that the ads converted.
 
-## What the earlier application missed
+## Design failure patterns
 
-The first Aurasunny attempt used four attractive but mostly ordinary scenes, then repeated one cream product card, logo, support text, and pill CTA at the bottom. The product never changed the event. The images looked like lifestyle photography with a retail UI pasted over them. This failed the source group's focal hierarchy, visual contradiction, and narrative product placement. A new concept must survive removal of decorative background detail; the remaining silhouette should still communicate a strange event.
+Ordinary lifestyle scenes with a repeated product card, logo and CTA can leave the product outside the visual event. Test the concept with decorative background detail removed: the remaining silhouette should still communicate a memorable action and the product's role in it.
 
-The second attempt introduced absurd objects, but the series kept the same headline-above/subject-below architecture. Tennis-ball earmuffs were a clear image but “Selective Hearing?” only named it. Two color ribbons converging on a remote required the viewer to infer channels; they looked decorative. Glass rain bars could read as a cage or obstacle, and an olive ribbon from remote to dog looked like a physical leash. The dog's size and the device's composited contact varied. The next pass must specify a single visual proposition, a meaningful verbal turn, and a legible product hinge before generating.
+An absurd object alone is insufficient when the headline merely names it or the product connection must be inferred through decorative lines. Specify one visual proposition, a meaningful verbal turn and a legible product hinge. Vary the layout architecture across a set; repeated headline-above/subject-below framing weakens distinct concepts.
 
-A later test improved the scene, then added type and an exact product cutout afterward. This made the type fit available gaps rather than shape the image from the outset: one headline collided with a dog's head, another sat on a dark vertical block, and a remote still read as a separate pasted object. For this style, text, subject, product, and negative space must be solved as one composition in the original image generation. If a generator cannot render an exact product, disclose that limit and review the result rather than disguising a late overlay as integrated art direction.
+Adding type or a product cutout after image generation can make both feel detached from the action. Solve text, subject, product and negative space as one composition in the original generation. If the generator cannot render an exact product, disclose that limit and review the result rather than presenting a late overlay as integrated art direction.
 
 ## Eight reference mechanisms
 

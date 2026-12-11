@@ -1,6 +1,6 @@
 ---
 name: commercial-poster-workgroup
-description: Turn a product link or supplied product assets into evidence-based, visually dramatic commercial posters with integrated copy, exact product identity, localized offers, and delivery-size review. Use for a complete ad poster set or when the user asks to reproduce the Aurasunny-style product ad workflow.
+description: Turn a product link or supplied product assets into evidence-based, visually dramatic commercial posters with integrated copy, exact product identity, localized offers, and delivery-size review. Use for a complete ad poster set or to reproduce the visual communication workflow.
 ---
 
 # 商用海报工作组
@@ -13,8 +13,7 @@ Use one coordinated process: **source evidence → audience tension → one-fram
 - For an unfamiliar product or market, use [brief and evidence](references/brief-and-evidence.md). Browse the product source and time-sensitive claims, prices, offers and local context. Separate observed product facts, seller claims, research-supported context, creative hypotheses and unknowns.
 - For concept development, use [concept and layout](references/concept-and-layout.md). Develop distinct attention mechanisms and choose the strongest claim-connected ones. If a style reference is supplied, first separate transferable grammar from its particular brand, subject, color and screenshot UI.
 - For image creation, use [production and review](references/production-and-review.md). Supply authorized canonical product imagery as identity reference, generate the complete art and exact copy together, then inspect the resulting pixels.
-- For a concrete quality benchmark, read [Aurasunny Jungle case](references/aurasunny-jungle-case.md) and inspect the four approved posters in `assets/jungle-case/posters/`. Treat them as **communication and finish examples**, not as templates to copy or as proof of performance. The case's product reference images in `assets/jungle-case/product-references/` are only for that SKU.
-- For a stronger dramatic-layout benchmark, read [Aurasunny training collar V5](references/aurasunny-collar-v5-case.md) and inspect its four previews in `assets/training-collar-v5/posters/`. Borrow the relationship between action, large type and product; verify all device details and claims independently.
+- For a dramatic-layout benchmark, read [poster preview grammar](references/poster-preview-grammar.md) and inspect the four brand-neutral previews in `assets/poster-previews/`. Borrow the relationship between action, large type and product; verify all product details and claims independently.
 
 ## Minimum production contract
 

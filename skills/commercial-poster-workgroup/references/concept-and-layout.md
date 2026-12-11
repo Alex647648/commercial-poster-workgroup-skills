@@ -4,7 +4,7 @@
 
 For supplied examples, map the subject, action, prop, copy, color masses, negative space, surface texture, edge crop and visible UI. Trace first fixation, second discovery and final reading path. Identify the narrative turn: a familiar friction becomes a single heightened event, then the product or its proxy resolves it. Across references, keep recurring relationships; allow palette, medium, font family, hero object and camera angle to vary unless the user demands close fidelity.
 
-The approved Aurasunny Jungle set illustrates four different relations: an external rainstorm is blocked at the window while the toy carries play inside; a theatrical sun makes heat tangible while play stays indoors; five toys become a cast the dog selects from; one toy links an active and a quiet moment. The reusable rule is the **product-linked transformation of a recognizable situation**, not the particular weather, curtains, dog breed or green/yellow palette.
+Look for a **product-linked transformation of a recognizable situation**: the product may change an action, link two subjects, redirect attention or make a hidden constraint visible. Preserve that causal relationship while changing the palette, medium, hero object and camera angle to fit the new brief.
 
 ## Concept card and selection
 

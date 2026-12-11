@@ -2,23 +2,23 @@
 
 一套可独立安装的 Codex skills，用于把产品资料、市场痛点和视觉参考转成有戏剧性、产品准确、文字与画面一体设计的商用海报。
 
-**7 个 skill｜完整案例参考｜可直接调用**
+**7 个 skill｜海报视觉预览｜可直接调用**
 
 ## 海报预览：戏剧化视觉参考
 
-选用此前视觉表现更强的训狗器 V5 海报：巨型文字参与画面叙事，狗的动作、场景冲突和产品共同形成第一眼的视觉钩子。点击查看较大预览；它们是生成式概念图，并非精确的 SKU 商品摄影或可直接投放的权利、参数与报价证明。
+四张无品牌视觉预览展示巨型文字、主体动作、场景冲突与产品如何共同形成第一眼的视觉钩子。点击图片查看较大版本。预览为生成式概念图；其中的产品外观与功能文字不能代替真实商品和投放信息的核验。
 
 | 声音过载：让 `LOUD` 成为可穿越的障碍 | 双犬场景：一只遥控器连接两只狗 |
 | --- | --- |
-| [![训狗器海报：金毛穿过碎裂的巨型 LOUD 字体，遥控器与接收器位于前景。](skills/commercial-poster-workgroup/assets/training-collar-v5/posters/01-loud.jpg)](skills/commercial-poster-workgroup/assets/training-collar-v5/posters/01-loud.jpg) | [![训狗器海报：两只狗从 TWO DOGS ONE REMOTE 字体前后跃出，一只遥控器和两只接收器位于前景。](skills/commercial-poster-workgroup/assets/training-collar-v5/posters/02-one-remote.jpg)](skills/commercial-poster-workgroup/assets/training-collar-v5/posters/02-one-remote.jpg) |
+| [![碎裂的巨型 LOUD 字体与奔跑的狗形成视觉冲突，遥控器和接收器位于前景。](skills/commercial-poster-workgroup/assets/poster-previews/01-type-as-obstacle.jpg)](skills/commercial-poster-workgroup/assets/poster-previews/01-type-as-obstacle.jpg) | [![两只狗穿过巨型文字，遥控器与两个接收器建立数量关系。](skills/commercial-poster-workgroup/assets/poster-previews/02-two-subjects-one-device.jpg)](skills/commercial-poster-workgroup/assets/poster-previews/02-two-subjects-one-device.jpg) |
 | 距离场景：`ROOM` 投下通向狗的视觉路径 | 户外泼水：水花与动作横穿画面 |
-| [![训狗器海报：巨型 ROOM 字体与草地影子形成通向金毛的纵深，遥控器及接收器位于前景。](skills/commercial-poster-workgroup/assets/training-collar-v5/posters/03-room.jpg)](skills/commercial-poster-workgroup/assets/training-collar-v5/posters/03-room.jpg) | [![训狗器海报：边牧跃过水花，接收器在前景，标题为 A SPLASH IS NOT A STOP SIGN。](skills/commercial-poster-workgroup/assets/training-collar-v5/posters/04-splash.jpg)](skills/commercial-poster-workgroup/assets/training-collar-v5/posters/04-splash.jpg) |
+| [![巨型 ROOM 字体投下长影，将视线引向远处的狗和前景产品。](skills/commercial-poster-workgroup/assets/poster-previews/03-type-as-landscape.jpg)](skills/commercial-poster-workgroup/assets/poster-previews/03-type-as-landscape.jpg) | [![狗跃过水花，水的弧线与标题、前景产品共同组织画面。](skills/commercial-poster-workgroup/assets/poster-previews/04-motion-through-type.jpg)](skills/commercial-poster-workgroup/assets/poster-previews/04-motion-through-type.jpg) |
 
-[训狗器视觉拆解](skills/commercial-poster-workgroup/references/aurasunny-collar-v5-case.md)说明这四张图的构图机制、产品核对边界和迁移方法。另有[Aurasunny Jungle 五件套案例](skills/commercial-poster-workgroup/references/aurasunny-jungle-case.md)，记录英国、澳大利亚和新西兰的本地场景、组套权益与已核验价格。[图片使用边界](ASSETS.md)适用于两组素材。
+[视觉构图说明](skills/commercial-poster-workgroup/references/poster-preview-grammar.md)解释四种可迁移的画面机制；[图片使用边界](ASSETS.md)说明预览的授权范围。
 
 ## 核心 Skill 执行决策链
 
-这是一条**可复现、可审查的工作决策链**。它记录输入、判断和交付标准，不依赖复用案例产品或固定画风。
+这是一条**可复现、可审查的工作决策链**。它记录输入、判断和交付标准，不依赖固定产品或画风。
 
 ```mermaid
 flowchart LR
@@ -75,14 +75,8 @@ cp -R commercial-poster-workgroup-skills/skills/commercial-poster-workgroup ~/.c
 
 主入口可单独使用；其他六个 skill 提供深入的专项指导。每个 skill 都有独立的 `SKILL.md`，所需参考资料位于该 skill 的 `references/`。完整目录清单见 [`manifest.json`](manifest.json)。
 
-## 案例与来源
-
-[`Aurasunny 训狗器 V5 案例`](skills/commercial-poster-workgroup/references/aurasunny-collar-v5-case.md)提供首页四张视觉参考，重点是戏剧性、主视觉与文字的一体构图。[`Aurasunny Jungle 案例`](skills/commercial-poster-workgroup/references/aurasunny-jungle-case.md)保存了英国、澳大利亚、新西兰四个 Facebook 广告方向、四张海报、产品参考图和[站外投放文案](skills/commercial-poster-workgroup/references/aurasunny-jungle-launch-copy.md)，重点是市场情境、套装权益和产品身份核验。Jungle 案例价格是 **2026-12-10** 的记录，不能当成实时价格。
-
-案例参考图中的品牌、包装与产品照片属于相应权利人；生成的案例海报也仅作流程展示。图像文件的使用边界见 [`ASSETS.md`](ASSETS.md)。不要把案例图中的产品替换成其他 SKU 后直接投放。
-
 本仓库从 [GC Aesthetic Style Skills](https://github.com/Alex647648/gc-aesthetic-style-skills) 中拆分工作流程部分，原有的 41 个实验风格 skill 未在此重复收录。
 
 ## License
 
-Skill 指令、参考说明和维护脚本采用 [MIT License](LICENSE)。案例图片不包含在 MIT 授权范围内，见 [`ASSETS.md`](ASSETS.md)。
+Skill 指令、参考说明和维护脚本采用 [MIT License](LICENSE)。预览图片不包含在 MIT 授权范围内，见 [`ASSETS.md`](ASSETS.md)。
